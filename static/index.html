@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice Desk</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23203a5c'/><path d='M9 17l5 5 9-11' stroke='white' stroke-width='3.5' fill='none'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#/">Invoice Desk</a>
+  <nav aria-label="Main">
+    <a href="#/" data-tab="run">Check an invoice</a>
+    <a href="#/history" data-tab="history">History <span id="waiting" class="count" hidden></span></a>
+    <a href="#/rules" data-tab="rules">Rules and records</a>
+  </nav>
+  <button id="reset" class="quiet">Reset demo data</button>
+</header>
+<main id="main"></main>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<script src="app.js" type="module"></script>
+</body>
+</html>
