@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: invoice-desk
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: GEMINI_API_KEY   # optional: without it the built-in reader is used
+        sync: false
