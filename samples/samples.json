@@ -1,0 +1,32 @@
+[
+  {
+    "key": "clean",
+    "title": "Straightforward order",
+    "hint": "One invoice, one PO, everything agrees.",
+    "file": "kaveri-KP-2207.pdf"
+  },
+  {
+    "key": "split",
+    "title": "Third part of a split order",
+    "hint": "Looks small next to the PO, until the first two parts are counted.",
+    "file": "coromandel-CSO-840.pdf"
+  },
+  {
+    "key": "duplicate",
+    "title": "Same bill, new number format",
+    "hint": "The PO still has room for it, so the PO check alone would pay it twice.",
+    "file": "shree-SLS-2026-0118.pdf"
+  },
+  {
+    "key": "bank",
+    "title": "New bank account",
+    "hint": "Vendor, PO and price are all right. Only the account has changed.",
+    "file": "nilgiri-NCS-0977.pdf"
+  },
+  {
+    "key": "scan",
+    "title": "Scan with no PO number",
+    "hint": "A crooked scan, tax folded into the total, and no PO.",
+    "file": "brightware-BW-318-scan.pdf"
+  }
+]
