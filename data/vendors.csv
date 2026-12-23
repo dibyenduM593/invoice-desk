@@ -1,0 +1,7 @@
+vendor_id,name,gstin_body,bank_account,ifsc,phone,email,terms_days,status
+V001,Kaveri Packaging Pvt Ltd,29AAQCK0001A1Z,50200011234417,HDFC0000123,+91 80 5550 0141,accounts@kaveri-packaging.example,30,active
+V002,Shree Logistics Services,33AAQFS0002B1Z,918020004471902,UTIB0000456,+91 44 5550 0172,billing@shree-logistics.example,15,active
+V003,Nilgiri Cold Storage LLP,33AAQFN0003C1Z,37210008856021,SBIN0007890,+91 42 5550 0118,finance@nilgiri-cold.example,30,active
+V004,BrightWare Facility Care,29AAQFB0004D1Z,64120077310958,ICIC0001122,+91 80 5550 0163,office@brightware.example,30,active
+V005,Coromandel Spices and Oils Pvt Ltd,37AAQCC0005E1Z,20440019287736,CNRB0003344,+91 89 5550 0195,ar@coromandel-oils.example,45,active
+V006,Arun Printers,29AAQFA0006F1Z,11780045562093,KKBK0005566,+91 80 5550 0127,hello@arun-printers.example,7,inactive

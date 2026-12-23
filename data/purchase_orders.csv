@@ -1,0 +1,9 @@
+po_no,vendor_id,buyer,buyer_email,gst_rate,status,item,qty,unit_price
+PO-4466,V002,Farah Khan,farah.khan@meridian-foods.example,18,open,Refrigerated freight Bengaluru to Chennai (per trip),12,14500.00
+PO-4471,V001,Rohit Menon,rohit.menon@meridian-foods.example,18,open,Corrugated box 5-ply 18x12x10,2000,42.00
+PO-4471,V001,Rohit Menon,rohit.menon@meridian-foods.example,18,open,BOPP packing tape 72mm,300,38.00
+PO-4475,V003,Farah Khan,farah.khan@meridian-foods.example,18,open,Cold storage rent per pallet per month,120,950.00
+PO-4480,V005,Rohit Menon,rohit.menon@meridian-foods.example,5,open,Refined sunflower oil 15 L tin,300,1850.00
+PO-4483,V004,Leena Das,leena.das@meridian-foods.example,18,open,Deep cleaning of kitchen (per visit),4,9500.00
+PO-4484,V004,Leena Das,leena.das@meridian-foods.example,18,open,Pest control treatment (per quarter),4,6000.00
+PO-4490,V006,Leena Das,leena.das@meridian-foods.example,18,closed,Printed menu cards A5,1000,12.00

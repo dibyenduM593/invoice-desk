@@ -1,0 +1,11 @@
+{
+  "company": {"name": "Meridian Foods Pvt Ltd", "gstin_body": "29AAQCM0010G1Z"},
+  "po_tolerance_percent": 2,
+  "po_tolerance_max_rupees": 1000,
+  "unit_price_tolerance_percent": 1,
+  "rounding_rupees": 1,
+  "possible_duplicate_days": 45,
+  "vendor_name_match": 0.85,
+  "po_guess_min_score": 0.5,
+  "po_guess_min_lead": 0.25
+}
